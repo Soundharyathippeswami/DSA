@@ -1,0 +1,61 @@
+#  Algorithms365 – Java & Data Structures and Algorithms
+
+Welcome to **Algorithms365**, my coding practice repository dedicated to improving problem-solving skills, strengthening Java fundamentals, and learning Data Structures and Algorithms (DSA).
+
+This repository documents my continuous coding journey through hands-on practice, logical problem-solving, and algorithm implementation using Java.
+
+##  Repository Structure
+
+
+Algorithms365/
+│
+├── Java/
+│   └── Java practice programs
+│
+├── DSA/
+│   └── Data Structures and Algorithms practice
+│
+└── README.md
+```
+
+## 🎯 Learning Goals
+
+- Strengthen Java programming fundamentals.
+- Improve logical thinking and problem-solving.
+- Understand array and string operations.
+- Practise data structures and algorithms.
+- Learn searching and sorting techniques.
+- Develop solutions with attention to edge cases.
+- Improve coding efficiency and time complexity.
+
+## 💻 Technologies Used
+
+- Java
+- Visual Studio Code
+- Git
+- GitHub
+
+## 📈 My Approach
+
+I believe consistent practice is the key to becoming a better programmer.
+
+For each problem, I focus on:
+1. Understanding the problem statement.
+2. Identifying the logic and approach.
+3. Writing a Java solution.
+4. Testing different inputs and edge cases.
+5. Understanding time and space complexity.
+
+## 🌱 Progress
+
+This is an ongoing learning repository. I will continue adding programs, practising new concepts, and improving my solutions as I progress.
+
+## 👩‍💻 Author
+
+**Soundharya T**
+
+GitHub: [@soundharyathippeswami](https://github.com/soundharyathippeswami)
+
+
+
+⭐ Thanks for visiting my repository! 
