@@ -73,6 +73,7 @@ GitHub: [@soundharyathippeswami](https://github.com/soundharyathippeswami)
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Soundharyathippeswami/DSA/tree/master/0001-two-sum) |
+| [0242-valid-anagram](https://github.com/Soundharyathippeswami/DSA/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
 | ------- |
@@ -82,4 +83,12 @@ GitHub: [@soundharyathippeswami](https://github.com/soundharyathippeswami)
 |  |
 | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Soundharyathippeswami/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Soundharyathippeswami/DSA/tree/master/0242-valid-anagram) |
+## Sorting
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Soundharyathippeswami/DSA/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
