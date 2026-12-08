@@ -74,10 +74,12 @@ GitHub: [@soundharyathippeswami](https://github.com/soundharyathippeswami)
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Soundharyathippeswami/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/Soundharyathippeswami/DSA/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Soundharyathippeswami/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0217-contains-duplicate](https://github.com/Soundharyathippeswami/DSA/tree/master/0217-contains-duplicate) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Soundharyathippeswami/DSA/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/Soundharyathippeswami/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Soundharyathippeswami/DSA/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
@@ -100,6 +102,7 @@ GitHub: [@soundharyathippeswami](https://github.com/soundharyathippeswami)
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Soundharyathippeswami/DSA/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/Soundharyathippeswami/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Soundharyathippeswami/DSA/tree/master/0242-valid-anagram) |
 ## Stack
 |  |
