@@ -71,6 +71,7 @@ GitHub: [@soundharyathippeswami](https://github.com/soundharyathippeswami)
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Soundharyathippeswami/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0066-plus-one](https://github.com/Soundharyathippeswami/DSA/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Soundharyathippeswami/DSA/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Soundharyathippeswami/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Hash Table
 |  |
 | ------- |
@@ -108,4 +109,8 @@ GitHub: [@soundharyathippeswami](https://github.com/soundharyathippeswami)
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/Soundharyathippeswami/DSA/tree/master/0066-plus-one) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Soundharyathippeswami/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
