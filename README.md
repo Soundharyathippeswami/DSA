@@ -75,6 +75,7 @@ GitHub: [@soundharyathippeswami](https://github.com/soundharyathippeswami)
 | [0136-single-number](https://github.com/Soundharyathippeswami/DSA/tree/master/0136-single-number) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Soundharyathippeswami/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/Soundharyathippeswami/DSA/tree/master/0217-contains-duplicate) |
+| [0403-frog-jump](https://github.com/Soundharyathippeswami/DSA/tree/master/0403-frog-jump) |
 | [0485-max-consecutive-ones](https://github.com/Soundharyathippeswami/DSA/tree/master/0485-max-consecutive-ones) |
 ## Hash Table
 |  |
@@ -121,6 +122,7 @@ GitHub: [@soundharyathippeswami](https://github.com/soundharyathippeswami)
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Soundharyathippeswami/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0403-frog-jump](https://github.com/Soundharyathippeswami/DSA/tree/master/0403-frog-jump) |
 ## Bit Manipulation
 |  |
 | ------- |
