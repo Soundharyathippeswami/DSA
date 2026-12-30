@@ -4,8 +4,7 @@
 //         {
 //             return new int[]{};
 //         }
-//         int left=0;
-//         int right=left+1;
+//    
 //         int result[]=new int[nums.length];
 //         for(int i=0;i<nums.length;i++)
 //         {
