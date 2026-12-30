@@ -78,6 +78,7 @@ GitHub: [@soundharyathippeswami](https://github.com/soundharyathippeswami)
 | [0403-frog-jump](https://github.com/Soundharyathippeswami/DSA/tree/master/0403-frog-jump) |
 | [0485-max-consecutive-ones](https://github.com/Soundharyathippeswami/DSA/tree/master/0485-max-consecutive-ones) |
 | [0905-sort-array-by-parity](https://github.com/Soundharyathippeswami/DSA/tree/master/0905-sort-array-by-parity) |
+| [0977-squares-of-a-sorted-array](https://github.com/Soundharyathippeswami/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/Soundharyathippeswami/DSA/tree/master/1089-duplicate-zeros) |
 ## Hash Table
 |  |
@@ -93,6 +94,7 @@ GitHub: [@soundharyathippeswami](https://github.com/soundharyathippeswami)
 | [0088-merge-sorted-array](https://github.com/Soundharyathippeswami/DSA/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Soundharyathippeswami/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0905-sort-array-by-parity](https://github.com/Soundharyathippeswami/DSA/tree/master/0905-sort-array-by-parity) |
+| [0977-squares-of-a-sorted-array](https://github.com/Soundharyathippeswami/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/Soundharyathippeswami/DSA/tree/master/1089-duplicate-zeros) |
 ## Binary Search
 |  |
@@ -112,6 +114,7 @@ GitHub: [@soundharyathippeswami](https://github.com/soundharyathippeswami)
 | [0217-contains-duplicate](https://github.com/Soundharyathippeswami/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Soundharyathippeswami/DSA/tree/master/0242-valid-anagram) |
 | [0905-sort-array-by-parity](https://github.com/Soundharyathippeswami/DSA/tree/master/0905-sort-array-by-parity) |
+| [0977-squares-of-a-sorted-array](https://github.com/Soundharyathippeswami/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Stack
 |  |
 | ------- |
