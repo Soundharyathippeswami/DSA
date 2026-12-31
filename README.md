@@ -81,6 +81,7 @@ GitHub: [@soundharyathippeswami](https://github.com/soundharyathippeswami)
 | [0905-sort-array-by-parity](https://github.com/Soundharyathippeswami/DSA/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Soundharyathippeswami/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/Soundharyathippeswami/DSA/tree/master/1089-duplicate-zeros) |
+| [2022-convert-1d-array-into-2d-array](https://github.com/Soundharyathippeswami/DSA/tree/master/2022-convert-1d-array-into-2d-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -144,4 +145,12 @@ GitHub: [@soundharyathippeswami](https://github.com/soundharyathippeswami)
 | [0584-find-customer-referee](https://github.com/Soundharyathippeswami/DSA/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/Soundharyathippeswami/DSA/tree/master/0595-big-countries) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Soundharyathippeswami/DSA/tree/master/1757-recyclable-and-low-fat-products) |
+## Matrix
+|  |
+| ------- |
+| [2022-convert-1d-array-into-2d-array](https://github.com/Soundharyathippeswami/DSA/tree/master/2022-convert-1d-array-into-2d-array) |
+## Simulation
+|  |
+| ------- |
+| [2022-convert-1d-array-into-2d-array](https://github.com/Soundharyathippeswami/DSA/tree/master/2022-convert-1d-array-into-2d-array) |
 <!---LeetCode Topics End-->
