@@ -5,16 +5,19 @@ class Solution {
             return new int[0][0];
         }
 
-        int[][] arr = new int[m][n];
 
-        int k = 0;
+        int[][] arr = new int[m][n];
+        int k=0;
 
         for(int i = 0; i < m; i++) {
 
             for(int j = 0; j < n; j++) {
-
-                arr[i][j] = original[k];
+                arr[i][j]=original[k];
                 k++;
+
+
+
+
             }
         }
 
