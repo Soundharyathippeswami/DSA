@@ -78,6 +78,7 @@ GitHub: [@soundharyathippeswami](https://github.com/soundharyathippeswami)
 | [0283-move-zeroes](https://github.com/Soundharyathippeswami/DSA/tree/master/0283-move-zeroes) |
 | [0403-frog-jump](https://github.com/Soundharyathippeswami/DSA/tree/master/0403-frog-jump) |
 | [0485-max-consecutive-ones](https://github.com/Soundharyathippeswami/DSA/tree/master/0485-max-consecutive-ones) |
+| [0566-reshape-the-matrix](https://github.com/Soundharyathippeswami/DSA/tree/master/0566-reshape-the-matrix) |
 | [0905-sort-array-by-parity](https://github.com/Soundharyathippeswami/DSA/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/Soundharyathippeswami/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/Soundharyathippeswami/DSA/tree/master/1089-duplicate-zeros) |
@@ -148,9 +149,11 @@ GitHub: [@soundharyathippeswami](https://github.com/soundharyathippeswami)
 ## Matrix
 |  |
 | ------- |
+| [0566-reshape-the-matrix](https://github.com/Soundharyathippeswami/DSA/tree/master/0566-reshape-the-matrix) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Soundharyathippeswami/DSA/tree/master/2022-convert-1d-array-into-2d-array) |
 ## Simulation
 |  |
 | ------- |
+| [0566-reshape-the-matrix](https://github.com/Soundharyathippeswami/DSA/tree/master/0566-reshape-the-matrix) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/Soundharyathippeswami/DSA/tree/master/2022-convert-1d-array-into-2d-array) |
 <!---LeetCode Topics End-->
